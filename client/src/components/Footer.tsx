@@ -19,6 +19,17 @@ export function Footer() {
             {t("footer.about")}
           </Link>
         </div>
+        {/* 工信部要求：网站底部标明备案号并链接到 beian.miit.gov.cn（与 aiactuary.cn 其它站点一致） */}
+        <p className="text-center" data-testid="text-footer-icp">
+          <a
+            href="https://beian.miit.gov.cn/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline-offset-2 hover:underline hover:text-foreground"
+          >
+            京ICP备2026005464号-2
+          </a>
+        </p>
       </div>
     </footer>
   );
